@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>🎯 Guess the Number</h1>
+    <p id="pick">Pick a number between  1 and 100 </p>
+    <p id="attempts">Attempts Left: 7</p>
+    <p id="highScore">High Score: 0</p>
+
+    <input type="number" id="userInput" placeholder="Enter your guess" min="1" max="100">
+    <br>
+    <button onclick="checkGuess()">Submit Guess</button>
+
+    <div class="message" id="message"></div>
+    <button class="restart" id="restartBtn" onclick="restartGame()">Play Again</button>
+</div>
+
+<!-- Sound Effects -->
+<audio id="successSound" src="success.mp3"></audio>
+<audio id="errorSound" src="error.mp3"></audio>
+<audio id="gameOverSound" src="gameover.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

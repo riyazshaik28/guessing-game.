@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.game-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 100px;
+  
+    border-radius: 15px;
+    display: inline-block;
+    width: 100%;
+    max-width: 600px;
+    height: 600px;
+    box-sizing: border-box;
+}
+
+input[type="number"] {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 250px;
+    margin-top: 10px;
+    font-size: 20px;
+
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 30px;
+    border: none;
+    background-color: crimson;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    
+    background-color:rgb(red, green, blue);
+    font-size: 20px;
+}
+
+.message {
+    margin-top: 20px;
+    font-size:20px;
+}
+
+.restart {
+    display: none;
+    margin-top: 20px;
+    background-color: #ff5252;
+}
+
+@media (max-width: 480px) {
+    .game-container {
+        width: 100%;
+    }
+}
+#attempts{
+    font-size:25px;
+    
+}
+ #highScore {
+font-size:25px;
+}
+
+#highScore{
+    font-size:25px;
+}
+#pick{
+ font-size:25px;
+}
